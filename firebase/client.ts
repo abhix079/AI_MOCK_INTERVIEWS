@@ -24,3 +24,31 @@ const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 
 export const auth = getAuth(app);
 export const db = getFirestore(app);
+
+
+
+
+
+
+
+// // Import the functions you need from the SDKs you need
+// import { initializeApp } from "firebase/app";
+// import { getAnalytics } from "firebase/analytics";
+// // TODO: Add SDKs for Firebase products that you want to use
+// // https://firebase.google.com/docs/web/setup#available-libraries
+
+// // Your web app's Firebase configuration
+// // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+// const firebaseConfig = {
+//   apiKey: "AIzaSyAACvqvorPmReO-pmtLzw-ujiDssPFVrh8",
+//   authDomain: "prepwise-8e776.firebaseapp.com",
+//   projectId: "prepwise-8e776",
+//   storageBucket: "prepwise-8e776.firebasestorage.app",
+//   messagingSenderId: "880948042200",
+//   appId: "1:880948042200:web:44e0c966dca3f6da70baad",
+//   measurementId: "G-J379V75PE7"
+// };
+
+// // Initialize Firebase
+// const app = initializeApp(firebaseConfig);
+// const analytics = getAnalytics(app);
